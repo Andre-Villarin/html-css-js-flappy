@@ -1,0 +1,144 @@
+body {
+    background-color: rgb(80, 181, 215);
+    min-width: 1200px;
+    overflow-x: hidden;
+    font-family: "VT323", monospace;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 300px 300px 600px;
+    grid-template-rows: 650px;
+    gap: 10px;
+
+    width: auto;
+    margin: 0 auto;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: auto;
+    height: auto;
+
+    background-color: white;
+    margin: 10px;
+    padding: 10px;
+
+    position: relative;
+    z-index: 1;
+}
+
+.rounded {
+    border-radius: 8%;
+}
+
+.image, .image-bg {
+    object-fit: contain;
+    z-index: 1;
+}
+
+.image {
+    height: 45%;
+    width: 45%;
+}
+.image-bg {
+    height: 630px;
+    width: 95%;
+    position: fixed;
+    z-index: 0;
+}
+
+.image-up {
+    transform: translateY(-45%);
+}
+
+.image-down {
+    transform: translateY(15%);
+}
+
+.image-transparent {
+    opacity: 0;
+}
+
+.image-show {
+    opacity: 1;
+}
+
+.headers, .caption {
+    align-self: start;
+    margin: 0.5rem;
+
+    z-index: 1;
+}
+.caption {
+    line-height: 1.5rem;
+    font-size: 3vh;
+}
+
+.p {
+    all: unset;
+    margin-bottom: 0.5rem;
+}
+
+.button-panel {
+    position: relative;
+    z-index: 3;
+}
+
+.button {
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    margin: .5rem;
+    cursor: pointer;
+
+    position: relative;
+    z-index: 3;
+}
+
+#action-button {
+    background-color: black;
+    border: 1px solid transparent;
+}
+
+#reset-button {
+    background-color: #790000;
+    border: 1px solid black;
+}
+
+
+#reset-button:hover {
+    background-color: white;
+    border-color: red;
+    color: #790000;
+}
+
+#reset-button:active {
+    background-color: #790000bd;
+    border-color: white;
+    color: white;
+}
+
+#action-button:hover {
+    background-color: white;
+    border-color: black;
+    color: black;
+}
+
+#action-button:active {
+    background-color: gray;
+    border-color: black;
+    color: white;
+}
+
+#title {
+    font-size: 8vh
+}
+
+#date {
+    font-size: 5vh;
+}

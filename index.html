@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="grid.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <script src="app.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="grid">
+        <article class="card">
+            <img class="image" id="image-1" src="images/flappy.png">
+            <img class="image-bg image-transparent" id="left-pipe" src="images/up.png">
+        </article>
+        <article class="card">
+            <img class="image" id="image-2" src="images/flappy.png">
+            <img class="image-bg image-transparent" id="right-pipe" src="images/down.png">
+        </article>
+        <article class="card rounded">    
+            <h1 class="headers" id="title">
+                HTML, CSS, JS
+            </h1>
+            <h2 class="headers" id="date">
+                June 11 2026
+            </h2>
+            <p class="caption">
+                ▶ Clicking the button will move the images up and down alternately.
+            </p>
+            <p class="caption">
+                ▶ Reset button will reset the images to their original position.
+            </p>
+
+            <div class="button-panel">
+                <button class="button" id="action-button">
+                    Try It Out!
+                </button>
+                <button class="button" id="reset-button">
+                    Reset
+                </button>
+            </div>
+        </article>
+    </div>
+</body>
+</html>
